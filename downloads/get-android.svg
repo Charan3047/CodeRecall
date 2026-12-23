@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="248" height="50" viewBox="0 0 248 50" role="img" aria-label="Download Android APK">
+<title>Download Android APK</title>
+<defs><linearGradient id="bg" x1="0%" x2="100%" y1="0%" y2="70%"><stop stop-color="#6744DB"/><stop offset="1" stop-color="#4631B7"/></linearGradient></defs>
+<rect x="1" y="1" width="246" height="48" rx="12" fill="url(#bg)" stroke="#9580FF"/>
+<path fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M29 14v14m-6-6 6 6 6-6M19 29v4q0 2 2 2h16q2 0 2-2v-4"/>
+<text x="142" y="30.8" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15.6" font-weight="700" fill="#fff">Download Android APK</text>
+</svg>
