@@ -1,0 +1,9 @@
+// Align reflection with the Kotlin 2.2.10 tooling patch.
+buildscript {
+    repositories { google(); mavenCentral() }
+    dependencies {
+        constraints { classpath("org.jetbrains.kotlin:kotlin-reflect:2.2.10") }
+    }
+}
+
+plugins { id "com.android.application" version "8.13.2" apply false }
